@@ -25,13 +25,13 @@ winget install wildgrass
 
 Wildgrass is made to be fully compatible with Hyprland and Kitty.
 
-**IMPORTANT!** See *[installation priority](#installation-priority)* for further information on dependencies. If that's not your worry, paste these sequentially into your terminal:
+**IMPORTANT!** See *[installation priority](#installation-priority)* for further information on dependencies.
 
-- **Ubuntu / Debian / Mint:**
+- **Ubuntu / Debian:**
 
 ```bash
 sudo apt install build-essential curl mpv yt-dlp ffmpeg pulseaudio-utils
-curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y
 source "$HOME/.cargo/env" && cargo install wildgrass
 ```
 
@@ -75,7 +75,7 @@ pub fn default_stations() -> Vec<Station> {
 }
 ```
 
-Don't worry though, your stations can be fully customised inside the app.
+Don't worry though, your stations are fully customisable inside the app.
 
 
 ## Keybinds
@@ -86,8 +86,6 @@ The only two keybinds that are functionally important but kind of hard to figure
 | --- | --- |
 | `t` | Cycles wildgrass on top of all windows, on the bottom of all windows, or normally |
 | `Ctrl+C` | Exit immediately |
-
-*Note: Unfortunately `t` (and window moving while playing using `↑ ↓ ← →`) only works on Windows, WSL, and Linux X11*
 
 Everything else should feel natural. Explore around! If you're ever stuck, type in a new terminal
 
