@@ -116,12 +116,12 @@ wildgrass --help
 ### Mandatory
 
 - **mpv** enables live audio streaming and audio control. (Stuff like pause with `space` and adjusting volume with `-`/`+`).
-- **Rust** & **Cargo** if you install with `cargo install wildgrass` or build from source.
+- **Rust** & **Cargo** if build from source.
 
 ### Recommended
 
 - **pactl** & **parec** enable visualiser, song recognition, and live lyrics syncing.
-- **ffmpeg** works as a backup to `mpv` when it acts up.
+- **ffmpeg** works as a backup to `mpv` as the visualiser's input when it acts up.
 - **yt-dlp** allows YouTube live stream radios to be added.
 
 If you're hoping for a more lightweight experience, I heavily recommend [radio-cli](https://github.com/margual56/radio-cli). It's a great app on its own. I "borrowed" a lot of design elements from it, too.
