@@ -87,6 +87,8 @@ The only two keybinds that are functionally important but kind of hard to figure
 | `t` | Cycles wildgrass on top of all windows, on the bottom of all windows, or normally |
 | `Ctrl+C` | Exit immediately |
 
+*Note: Unfortunately `t` (and window moving while playing using `↑ ↓ ← →`) only works on Windows, WSL, and Linux X11*
+
 Everything else should feel natural. Explore around! If you're ever stuck, type in a new terminal
 
 ```bash
